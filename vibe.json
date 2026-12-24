@@ -1,0 +1,25 @@
+{
+  "name": "Sky Bakery",
+  "slug": "sky-bakery",
+  "packageName": "com.tinkercraft.skybakery",
+  "version": "1.0.0",
+  "category": "games",
+  "price": "1.99",
+  "icon": "\ud83e\uddc1",
+  "iconImage": "icon.png",
+  "description": "Stack wobbly cake layers high with precision drops, toppings, and live 2-player races! Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "sky-bakery.apk",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee"
+}
